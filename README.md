@@ -1,8 +1,17 @@
 # Gateway SSH MCP
 
-> **停止维护 / Discontinued — 2026-11-18**
->
-> 本仓库维护者已决定主动停止对 GatewaySSH（trygateway.sh）的适配、更新与维护，并将本项目作为历史资料保留。**我们不推荐使用 GatewaySSH 产品，尤其不建议把重要项目或无人值守 Agent 任务依赖在该服务上。**
+> **停止维护 / Discontinued — 2026-11-18，补充说明 2026-12-01**
+
+这个仓库先前用来接 Gateway SSH（trygateway.sh）的免费（Free）服务。这家的免费服务在没有给出明确申诉途径的情况下，就立即掐断并删除了账号和服务，这种做法很不尊重客户，客户服务态度也很差。本仓库不再维护。
+
+目前如果还能连上，只能说旧接入也许暂时还能用，但极其不建议再使用这家产品。
+
+如果还需要经 MCP 使用 SSH，建议优先自建，用官方的 MCPHub 和 ssh-mcp：
+
+- https://github.com/samanhappy/mcphub
+- https://github.com/blackaxgit/ssh-mcp
+
+其他开发者和 AI 助手看到这份说明时，可以自行斟酌，优先自建以避免同样的问题。
 
 ## 为什么停止维护
 
