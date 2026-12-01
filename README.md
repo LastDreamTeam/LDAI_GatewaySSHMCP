@@ -1,5 +1,7 @@
 # Gateway SSH MCP
 
+[中文](README.md) | [English](README.en.md)
+
 > **停止维护 / Discontinued — 2026-11-18，补充说明 2026-12-01**
 
 这个仓库先前用来接 Gateway SSH（trygateway.sh）的免费（Free）服务。这家的免费服务在没有给出明确申诉途径的情况下，就立即掐断并删除了账号和服务，这种做法很不尊重客户，客户服务态度也很差。本仓库不再维护。
